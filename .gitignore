@@ -347,3 +347,19 @@ healthchecksdb
 
 # Backup folder for Package Reference Convert tool in Visual Studio 2017
 MigrationBackup/
+
+# Project-specific local configuration
+.env
+.env.*
+!.env.example
+
+config.local.json
+database.local.ini
+LocalDependencies.props
+
+# Runtime logs
+*.log
+
+# Local database backups
+*.sql.bak
+*.dump
